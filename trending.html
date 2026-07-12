@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trending - Stackly</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- 1. Header (Sticky & Enhanced) -->
+  <header>
+    <div class="logo">
+      <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+        <img src="Assets/logo.webp" alt="Stackly Logo" style="height: 40px; width: auto; object-fit: contain; filter: invert(61%) sepia(91%) saturate(3015%) hue-rotate(153deg) brightness(103%) contrast(106%);">
+      </a>
+    </div>
+    
+    <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    
+    <div class="nav-center">
+      <nav>
+        <ul>
+          <li><a href="discover.html"><i class="fa-solid fa-compass"></i> Discover</a></li>
+          <li><a href="trending.html"><i class="fa-solid fa-fire"></i> Trending</a></li>
+          <li><a href="podcasts.html"><i class="fa-solid fa-microphone"></i> Podcasts</a></li>
+          <li><a href="premium.html"><i class="fa-solid fa-crown"></i> Premium</a></li>
+        </ul>
+      </nav>
+      
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Artists, songs, or podcasts">
+      </div>
+      
+      <div class="auth-buttons">
+        <a href="login.html" class="login-btn">Log In</a>
+        <a href="signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Improved Hero Section -->
+  <section class="hero" id="trending-hero">
+    <div class="slider-container">
+      <div class="slide active" style="background-image: url('Assets/movie_wallpaper_1.webp');"></div>
+      <div class="slide" style="background-image: url('Assets/movie_wallpaper_2.webp');"></div>
+      <div class="slide" style="background-image: url('Assets/movie_wallpaper_3.webp');"></div>
+    </div>
+    <div class="slider-overlay"></div>
+    
+    <div class="hero-content">
+      <h1>The World Is <span>Listening</span></h1>
+      <p>Explore the biggest global hits, viral phenomena, and chart-topping movies happening right now.</p>
+      <div class="cta-group">
+        <a href="#global-charts" class="cta-btn cta-primary"><i class="fa-solid fa-chart-simple"></i> View Charts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Content -->
+  <section id="global-charts">
+    <div class="section-header">
+      <h2>Global Top 50</h2>
+    </div>
+    <div class="grid-container grid-large">
+      <div class="card">
+        <img src="Assets/images (31).webp" alt="Global Top 50">
+        <h3>Global Top 50</h3>
+        <p>The most played tracks right now.</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="card">
+        <img src="Assets/images (32).webp" alt="Viral Hits">
+        <h3>Viral Hits</h3>
+        <p>Songs taking over the internet.</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="card">
+        <img src="Assets/images (33).webp" alt="Late Night Vibes">
+        <h3>Late Night Vibes</h3>
+        <p>Chill tracks for the midnight hour.</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="card">
+        <img src="Assets/images (34).webp" alt="Morning Energy">
+        <h3>Morning Energy</h3>
+        <p>Start your day with high energy.</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="movies" class="bg-alt">
+    <div class="section-header">
+      <h2>Trending Shows & Movies</h2>
+    </div>
+    <div class="grid-container">
+      <div class="card"><img src="Assets/movie_wallpaper_4.webp" alt="Show 1"><h3>Cyberpunk Era</h3><p>Trending TV</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/movie_wallpaper_5.webp" alt="Show 2"><h3>The Last Frontier</h3><p>Blockbuster</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/movie_wallpaper_7.webp" alt="Show 3"><h3>Neon Nights</h3><p>Award Winner</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/movie_wallpaper_8.webp" alt="Show 4"><h3>Dark Horizon</h3><p>New Season</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+    </div>
+  </section>
+
+  <!-- Enhanced Footer -->
+ <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+  <a href="index.html">
+    <img src="Assets/logo.webp" alt="Stackly Logo" style="height: 50px; width: auto; object-fit: contain; filter: invert(61%) sepia(91%) saturate(3015%) hue-rotate(153deg) brightness(103%) contrast(106%);">
+  </a>
+</div>
+        <p>The premium destination for audio streaming. Discover millions of tracks, curated playlists, and exclusive podcasts globally.</p>
+        <div class="social-links">
+          <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+           <li><a href="discover.html"><i class="fa-solid fa-compass"></i> Discover</a></li>
+          <li><a href="trending.html"><i class="fa-solid fa-fire"></i> Trending</a></li>
+          <li><a href="podcasts.html"><i class="fa-solid fa-microphone"></i> Podcasts</a></li>
+          <li><a href="premium.html"><i class="fa-solid fa-crown"></i> Premium</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Communities</h4>
+        <ul>
+          <li><a href="404.html">For Artists</a></li>
+          <li><a href="404.html">Developers</a></li>
+          <li><a href="404.html">Advertising</a></li>
+          <li><a href="404.html">Investors</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Get exclusive releases directly to your inbox.</p>
+          <div class="input-wrapper">
+            <input type="email" placeholder="Email address">
+            <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="links" style="display: flex; gap: 20px;">
+        <a href="404.html">Legal</a>
+        <a href="404.html">Privacy Center</a>
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Cookies</a>
+      </div>
+      <div class="payment-methods">
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+        <i class="fa-brands fa-cc-amex"></i>
+        <i class="fa-brands fa-cc-paypal"></i>
+      </div>
+      <p>&copy; 2026 Stackly AB. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

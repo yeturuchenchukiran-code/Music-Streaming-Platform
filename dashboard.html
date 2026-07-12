@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Stackly</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- 1. Header -->
+  <header class="dashboard-header-bar">
+    <a href="index.html" class="logo">
+      <img src="Assets/logo.webp" alt="Stackly Logo" class="logo-image">
+    </a>
+
+    <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="nav-center dashboard-nav">
+      <nav>
+        <ul>
+          <li><a href="#profile"><i class="fa-solid fa-user"></i> Profile</a></li>
+          <li><a href="#recent"><i class="fa-solid fa-clock-rotate-left"></i> Recent</a></li>
+          <li><a href="#recommended"><i class="fa-solid fa-star"></i> Recommended</a></li>
+          <li><a href="#playlists"><i class="fa-solid fa-list"></i> Playlists</a></li>
+        </ul>
+      </nav>
+
+      <div class="dashboard-actions">
+        <a href="#notifications" class="dashboard-pill"><i class="fa-solid fa-bell"></i></a>
+        <a href="index.html" class="dashboard-pill logout-pill"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard-main">
+
+    <!-- 2. User Profile / Welcome -->
+    <section id="profile" class="dashboard-header">
+      <div class="dashboard-header-top">
+        <img src="Assets/images (61).webp" alt="User Profile" class="profile-avatar">
+        <div class="dashboard-header-copy">
+          <span class="eyebrow-pill">Premium Member</span>
+          <h2 id="dashboard-user-name">Welcome Back!</h2>
+          <p>Your premium subscription is active. Explore curated playlists, new releases, and exclusive podcasts.</p>
+        </div>
+      </div>
+
+      <div class="dashboard-metrics">
+        <div class="metric-card">
+          <span class="metric-label">Listening Hours</span>
+          <strong>1,256 hrs</strong>
+          <span class="metric-note">Last 30 days</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Saved Tracks</span>
+          <strong>2,840</strong>
+          <span class="metric-note">Across your library</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Playlists</span>
+          <strong>16</strong>
+          <span class="metric-note">Curated for you</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">New Releases</span>
+          <strong>12</strong>
+          <span class="metric-note">Recommended today</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Recently Played -->
+    <section id="recent">
+      <div class="section-header">
+        <h2>Recently Played</h2>
+        <a href="#recent" class="view-all">View all</a>
+      </div>
+      <div class="grid-container">
+        <div class="card with-play">
+          <img src="Assets/images (62).webp" alt="Midnight Drive">
+          <h3>Midnight Drive</h3>
+          <button class="play-btn" aria-label="Play Midnight Drive"><i class="fa-solid fa-play"></i></button>
+        </div>
+        <div class="card with-play">
+          <img src="Assets/images (63).webp" alt="Chill Beats">
+          <h3>Chill Beats</h3>
+          <button class="play-btn" aria-label="Play Chill Beats"><i class="fa-solid fa-play"></i></button>
+        </div>
+        <div class="card with-play">
+          <img src="Assets/images (64).webp" alt="Rock Anthems">
+          <h3>Rock Anthems</h3>
+          <button class="play-btn" aria-label="Play Rock Anthems"><i class="fa-solid fa-play"></i></button>
+        </div>
+        <div class="card with-play">
+          <img src="Assets/images (65).webp" alt="Study Focus">
+          <h3>Study Focus</h3>
+          <button class="play-btn" aria-label="Play Study Focus"><i class="fa-solid fa-play"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Recommended For You -->
+    <section id="recommended" class="bg-alt">
+      <div class="section-header">
+        <h2>Recommended For You</h2>
+        <a href="#recommended" class="view-all">Refresh</a>
+      </div>
+      <div class="grid-container">
+        <div class="card circle-img">
+          <img src="Assets/images (66).webp" alt="Top Artist">
+          <h3>Suggested Artist 1</h3>
+        </div>
+        <div class="card with-play">
+          <img src="Assets/images (67).webp" alt="Suggested Album">
+          <h3>New Album Mix</h3>
+          <button class="play-btn" aria-label="Play New Album Mix"><i class="fa-solid fa-play"></i></button>
+        </div>
+        <div class="card circle-img">
+          <img src="Assets/images (68).webp" alt="Top Artist 2">
+          <h3>Suggested Artist 2</h3>
+        </div>
+        <div class="card with-play">
+          <img src="Assets/images (69).webp" alt="Weekly Discover">
+          <h3>Discover Weekly</h3>
+          <button class="play-btn" aria-label="Play Discover Weekly"><i class="fa-solid fa-play"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Your Playlists -->
+    <section id="playlists">
+      <div class="section-header">
+        <h2>Your Playlists</h2>
+        <a href="#playlists" class="view-all">Create playlist</a>
+      </div>
+      <div class="grid-container">
+        <div class="card with-play">
+          <img src="Assets/images (70).webp" alt="Workout Mix">
+          <h3>Workout Mix</h3>
+          <p>25 Songs</p>
+          <button class="play-btn" aria-label="Play Workout Mix"><i class="fa-solid fa-play"></i></button>
+        </div>
+        <div class="card with-play">
+          <img src="Assets/images (71).webp" alt="Roadtrip">
+          <h3>Roadtrip</h3>
+          <p>40 Songs</p>
+          <button class="play-btn" aria-label="Play Roadtrip"><i class="fa-solid fa-play"></i></button>
+        </div>
+        <div class="card create-card">
+          <div class="create-card-inner">
+            <i class="fa-solid fa-plus"></i>
+            <h3>Create New</h3>
+            <p>Add a custom playlist with your favorite tracks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Top Artists -->
+    <section id="top-artists" class="bg-alt">
+      <div class="section-header">
+        <h2>Your Top Artists</h2>
+        <a href="#top-artists" class="view-all">See all</a>
+      </div>
+      <div class="grid-container">
+        <div class="card circle-img">
+          <img src="Assets/images (72).webp" alt="Artist A">
+          <h3>Artist A</h3>
+        </div>
+        <div class="card circle-img">
+          <img src="Assets/images (73).webp" alt="Artist B">
+          <h3>Artist B</h3>
+        </div>
+        <div class="card circle-img">
+          <img src="Assets/images (74).webp" alt="Artist C">
+          <h3>Artist C</h3>
+        </div>
+        <div class="card circle-img">
+          <img src="Assets/images (75).webp" alt="Artist D">
+          <h3>Artist D</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Dynamic Email/Notifications section -->
+    <section id="notifications">
+      <div class="section-header">
+        <h2>Notifications & Emails</h2>
+      </div>
+      <p class="section-subtitle">Stay up to date with the latest from your favorite artists and account alerts.</p>
+      <div class="email-section" id="dynamic-emails"></div>
+    </section>
+
+    <!-- 8. Liked Songs -->
+    <section id="liked">
+      <div class="section-header">
+        <h2>Liked Songs</h2>
+        <span class="view-all">152 songs</span>
+      </div>
+      <div class="grid-container">
+        <div class="card liked-card">
+          <i class="fa-solid fa-heart"></i>
+          <div>
+            <h3>Liked Songs</h3>
+            <p>Build your favorites playlist and listen anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Settings/Account Management -->
+    <section id="settings">
+      <div class="section-header">
+        <h2>Account Settings</h2>
+      </div>
+      <div class="button-group">
+        <a href="#" class="cta-btn secondary">Edit Profile</a>
+        <a href="#" class="cta-btn">Manage Subscription</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <a href="index.html">
+            <img src="Assets/logo.webp" alt="Stackly Logo" class="logo-image footer-logo">
+          </a>
+        </div>
+        <p>The premium destination for audio streaming. Discover millions of tracks, curated playlists, and exclusive podcasts globally.</p>
+        <div class="social-links">
+          <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="discover.html"><i class="fa-solid fa-compass"></i> Discover</a></li>
+          <li><a href="trending.html"><i class="fa-solid fa-fire"></i> Trending</a></li>
+          <li><a href="podcasts.html"><i class="fa-solid fa-microphone"></i> Podcasts</a></li>
+          <li><a href="premium.html"><i class="fa-solid fa-crown"></i> Premium</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Communities</h4>
+        <ul>
+          <li><a href="404.html">For Artists</a></li>
+          <li><a href="404.html">Developers</a></li>
+          <li><a href="404.html">Advertising</a></li>
+          <li><a href="404.html">Investors</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Get exclusive releases directly to your inbox.</p>
+          <div class="input-wrapper">
+            <input type="email" placeholder="Email address">
+            <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="links">
+        <a href="404.html">Legal</a>
+        <a href="404.html">Privacy Center</a>
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Cookies</a>
+      </div>
+      <div class="payment-methods">
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+        <i class="fa-brands fa-cc-amex"></i>
+        <i class="fa-brands fa-cc-paypal"></i>
+      </div>
+      <p>&copy; 2026 Stackly AB. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+
+  
+</body>
+</html>

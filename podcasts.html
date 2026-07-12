@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podcasts - Stackly</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+        <img src="Assets/logo.webp" alt="Stackly Logo" style="height: 40px; width: auto; object-fit: contain; filter: invert(61%) sepia(91%) saturate(3015%) hue-rotate(153deg) brightness(103%) contrast(106%);">
+      </a>
+    </div>
+    
+    <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    
+    <div class="nav-center">
+      <nav>
+        <ul>
+          <li><a href="discover.html"><i class="fa-solid fa-compass"></i> Discover</a></li>
+          <li><a href="trending.html"><i class="fa-solid fa-fire"></i> Trending</a></li>
+          <li><a href="podcasts.html"><i class="fa-solid fa-microphone"></i> Podcasts</a></li>
+          <li><a href="premium.html"><i class="fa-solid fa-crown"></i> Premium</a></li>
+        </ul>
+      </nav>
+      
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Artists, songs, or podcasts">
+      </div>
+      
+      <div class="auth-buttons">
+        <a href="login.html" class="login-btn">Log In</a>
+        <a href="signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Improved Hero Section -->
+  <section class="hero" id="podcasts-hero">
+    <div class="slider-container">
+      <div class="slide active" style="background-image: url('Assets/images (58).webp');"></div>
+      <div class="slide" style="background-image: url('Assets/images (59).webp');"></div>
+      <div class="slide" style="background-image: url('Assets/images (60).webp');"></div>
+    </div>
+    <div class="slider-overlay"></div>
+    
+    <div class="hero-content">
+      <h1>Dive Into <span>Stories</span></h1>
+      <p>Discover award-winning podcasts covering tech, true crime, comedy, and daily news. Listen offline anywhere.</p>
+      <div class="cta-group">
+        <a href="#top-podcasts" class="cta-btn cta-primary"><i class="fa-solid fa-headphones"></i> Browse Library</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Podcast Categories -->
+  <section id="top-podcasts">
+    <div class="section-header">
+      <h2>Popular Podcasts</h2>
+    </div>
+    <div class="grid-container grid-large">
+      <div class="card">
+        <img src="Assets/images (54).webp" alt="The Daily Tech">
+        <h3>The Daily Tech</h3>
+        <p>Tech News & Updates</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="card">
+        <img src="Assets/images (55).webp" alt="True Crime Files">
+        <h3>True Crime Files</h3>
+        <p>Mystery & Crime</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="card">
+        <img src="Assets/images (56).webp" alt="Mindful Moments">
+        <h3>Mindful Moments</h3>
+        <p>Health & Wellness</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="card">
+        <img src="Assets/images (57).webp" alt="Comedy Hour">
+        <h3>Comedy Hour</h3>
+        <p>Standup & Interviews</p>
+        <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="bg-alt">
+    <div class="section-header">
+      <h2>Browse Categories</h2>
+    </div>
+    <div class="grid-container">
+      <div class="card"><img src="Assets/images (73).webp" alt="Business"><h3>Business</h3><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/images (74).webp" alt="Education"><h3>Education</h3><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/images (75).webp" alt="History"><h3>History</h3><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/images (76).webp" alt="Science"><h3>Science</h3><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+    </div>
+  </section>
+
+  <!-- Enhanced Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+  <a href="index.html">
+    <img src="Assets/logo.webp" alt="Stackly Logo" style="height: 50px; width: auto; object-fit: contain; filter: invert(61%) sepia(91%) saturate(3015%) hue-rotate(153deg) brightness(103%) contrast(106%);">
+  </a>
+</div>
+        <p>The premium destination for audio streaming. Discover millions of tracks, curated playlists, and exclusive podcasts globally.</p>
+        <div class="social-links">
+          <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+           <li><a href="discover.html"><i class="fa-solid fa-compass"></i> Discover</a></li>
+          <li><a href="trending.html"><i class="fa-solid fa-fire"></i> Trending</a></li>
+          <li><a href="podcasts.html"><i class="fa-solid fa-microphone"></i> Podcasts</a></li>
+          <li><a href="premium.html"><i class="fa-solid fa-crown"></i> Premium</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Communities</h4>
+        <ul>
+          <li><a href="404.html">For Artists</a></li>
+          <li><a href="404.html">Developers</a></li>
+          <li><a href="404.html">Advertising</a></li>
+          <li><a href="404.html">Investors</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Get exclusive releases directly to your inbox.</p>
+          <div class="input-wrapper">
+            <input type="email" placeholder="Email address">
+            <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="links" style="display: flex; gap: 20px;">
+        <a href="404.html">Legal</a>
+        <a href="404.html">Privacy Center</a>
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Cookies</a>
+      </div>
+      <div class="payment-methods">
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+        <i class="fa-brands fa-cc-amex"></i>
+        <i class="fa-brands fa-cc-paypal"></i>
+      </div>
+      <p>&copy; 2026 Stackly AB. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

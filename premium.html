@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium - Stackly</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+        <img src="Assets/logo.webp" alt="Stackly Logo" style="height: 40px; width: auto; object-fit: contain; filter: invert(61%) sepia(91%) saturate(3015%) hue-rotate(153deg) brightness(103%) contrast(106%);">
+      </a>
+    </div>
+    
+    <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    
+    <div class="nav-center">
+      <nav>
+        <ul>
+          <li><a href="discover.html"><i class="fa-solid fa-compass"></i> Discover</a></li>
+          <li><a href="trending.html"><i class="fa-solid fa-fire"></i> Trending</a></li>
+          <li><a href="podcasts.html"><i class="fa-solid fa-microphone"></i> Podcasts</a></li>
+          <li><a href="premium.html"><i class="fa-solid fa-crown"></i> Premium</a></li>
+        </ul>
+      </nav>
+      
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Artists, songs, or podcasts">
+      </div>
+      
+      <div class="auth-buttons">
+        <a href="login.html" class="login-btn">Log In</a>
+        <a href="signup.html" class="signup-btn">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Improved Hero Section -->
+  <section class="hero" id="premium-hero">
+    <div class="slider-container">
+      <div class="slide active" style="background-image: url('Assets/images (81) (1).webp');"></div>
+      <div class="slide" style="background-image: url('Assets/images (82).webp');"></div>
+    </div>
+    <div class="slider-overlay"></div>
+    
+    <div class="hero-content">
+      <h1>Go <span>Premium</span>. Be Happy.</h1>
+      <p>Unlock high-fidelity ad-free listening, offline downloads, and exclusive content you won't find anywhere else.</p>
+      <div class="cta-group">
+        <a href="#plans" class="cta-btn cta-primary"><i class="fa-solid fa-crown"></i> View Plans</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscription Plans -->
+  <section id="plans">
+    <div class="section-header" style="justify-content: center; text-align: center;">
+      <h2 style="margin: 0 auto;">Choose Your Premium</h2>
+    </div>
+    <div class="grid-container pricing-grid">
+      <div class="card" style="align-items: center; text-align: center; padding: 40px 20px;">
+        <i class="fa-solid fa-user" style="font-size: 3.5rem; color: var(--accent-color); margin-bottom: 25px;"></i>
+        <h3 style="font-size: 1.5rem;">Individual</h3>
+        <p style="font-size: 1.2rem; font-weight: bold; color: #fff; margin: 10px 0;">$9.99 / month</p>
+        <p>1 Account<br>Ad-free music<br>Offline listening.</p>
+        <a href="signup.html" class="cta-btn cta-primary" style="margin-top: 25px; width: 100%;">Get Individual</a>
+      </div>
+      <div class="card" style="align-items: center; text-align: center; padding: 40px 20px; border: 2px solid var(--accent-color); transform: scale(1.05); z-index: 1;">
+        <div style="position: absolute; top: 0; background: var(--accent-color); color: var(--bg-color); width: 100%; padding: 5px; font-weight: bold; font-size: 0.8rem;">MOST POPULAR</div>
+        <i class="fa-solid fa-users" style="font-size: 3.5rem; color: var(--accent-color); margin-bottom: 25px; margin-top: 15px;"></i>
+        <h3 style="font-size: 1.5rem;">Family</h3>
+        <p style="font-size: 1.2rem; font-weight: bold; color: #fff; margin: 10px 0;">$14.99 / month</p>
+        <p>Up to 6 accounts<br>Block explicit music<br>Shared family mix.</p>
+        <a href="signup.html" class="cta-btn cta-primary" style="margin-top: 25px; width: 100%;">Get Family</a>
+      </div>
+      <div class="card" style="align-items: center; text-align: center; padding: 40px 20px;">
+        <i class="fa-solid fa-graduation-cap" style="font-size: 3.5rem; color: var(--accent-color); margin-bottom: 25px;"></i>
+        <h3 style="font-size: 1.5rem;">Student</h3>
+        <p style="font-size: 1.2rem; font-weight: bold; color: #fff; margin: 10px 0;">$4.99 / month</p>
+        <p>1 Account<br>Hulu included<br>Discount for eligible students.</p>
+        <a href="signup.html" class="cta-btn cta-primary" style="margin-top: 25px; width: 100%;">Get Student</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exclusive Content -->
+  <section id="exclusive" class="bg-alt">
+    <div class="section-header">
+      <h2>Exclusive Premium Content</h2>
+    </div>
+    <div class="grid-container">
+      <div class="card"><img src="Assets/images (77).webp" alt="Exclusive 1"><h3>Live Sessions</h3><p>Unplugged & Raw</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/images (78).webp" alt="Exclusive 2"><h3>Behind the Mics</h3><p>Studio Secrets</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/images (79).webp" alt="Exclusive 3"><h3>Early Access</h3><p>Listen First</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+      <div class="card"><img src="Assets/images (80).webp" alt="Exclusive 4"><h3>Hi-Fi Masters</h3><p>Lossless Audio</p><div class="play-btn"><i class="fa-solid fa-play"></i></div></div>
+    </div>
+  </section>
+
+  <!-- Enhanced Footer -->
+ <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+  <a href="index.html">
+    <img src="Assets/logo.webp" alt="Stackly Logo" style="height: 50px; width: auto; object-fit: contain; filter: invert(61%) sepia(91%) saturate(3015%) hue-rotate(153deg) brightness(103%) contrast(106%);">
+  </a>
+</div>
+        <p>The premium destination for audio streaming. Discover millions of tracks, curated playlists, and exclusive podcasts globally.</p>
+        <div class="social-links">
+          <a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="404.html"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+           <li><a href="discover.html"><i class="fa-solid fa-compass"></i> Discover</a></li>
+          <li><a href="trending.html"><i class="fa-solid fa-fire"></i> Trending</a></li>
+          <li><a href="podcasts.html"><i class="fa-solid fa-microphone"></i> Podcasts</a></li>
+          <li><a href="premium.html"><i class="fa-solid fa-crown"></i> Premium</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Communities</h4>
+        <ul>
+          <li><a href="404.html">For Artists</a></li>
+          <li><a href="404.html">Developers</a></li>
+          <li><a href="404.html">Advertising</a></li>
+          <li><a href="404.html">Investors</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <div class="newsletter-form">
+          <p>Get exclusive releases directly to your inbox.</p>
+          <div class="input-wrapper">
+            <input type="email" placeholder="Email address">
+            <button><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="links" style="display: flex; gap: 20px;">
+        <a href="404.html">Legal</a>
+        <a href="404.html">Privacy Center</a>
+        <a href="404.html">Privacy Policy</a>
+        <a href="404.html">Cookies</a>
+      </div>
+      <div class="payment-methods">
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+        <i class="fa-brands fa-cc-amex"></i>
+        <i class="fa-brands fa-cc-paypal"></i>
+      </div>
+      <p>&copy; 2026 Stackly AB. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
